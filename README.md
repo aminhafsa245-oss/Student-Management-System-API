@@ -138,4 +138,4 @@ https://www.linkedin.com/in/hafsa-amin-5793b2289/
 
 ## 📄 License
 
-This project was developed for educational and learning purposes as part of the DecodeLabs Backend Development Internship.
+This project was developed for educational and learning purposes.
